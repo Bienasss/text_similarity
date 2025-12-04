@@ -1,0 +1,21 @@
+Python yra populiari programavimo kalba, kuri naudojama duomenų analizei ir mašininiam mokymuisi.
+Mašininis mokymasis yra dirbtinio intelekto šaka, kuri leidžia kompiuteriams mokytis iš duomenų.
+Duomenų analizė yra svarbi sritis, kuri padeda suprasti didelius duomenų kiekius.
+Natūralios kalbos apdorojimas leidžia kompiuteriams suprasti ir generuoti žmonių kalbą.
+Dirbtinis intelektas keičia daugelį sričių, įskaitant mediciną, transportą ir verslą.
+Programavimas yra įgūdis, kurį galima išmokti praktikuojant ir spręsdamas problemas.
+Algoritmai yra žingsnis po žingsnio instrukcijos, kaip išspręsti konkrečią problemą.
+Duomenų struktūros padeda efektyviai organizuoti ir saugoti informaciją kompiuteriuose.
+Programavimo kalbos turi skirtingus tikslus ir yra tinkamos skirtingoms užduotims.
+Programuotojai naudoja įvairias priemones ir bibliotekas, kad greičiau sukurtų programas.
+Mokymasis programavimo padeda lavinti loginį mąstymą ir problemų sprendimo įgūdžius.
+Duomenų bazės leidžia saugoti ir valdyti didelius informacijos kiekius.
+Web programavimas apima frontend ir backend kūrimą, kad sukurtų interaktyvias svetaines.
+Mobilioji programavimo sritis auga ir reikalauja specialių įgūdžių.
+Saugumas informacinių sistemų yra kritiškai svarbus šiuolaikiniame pasaulyje.
+Cloud computing leidžia naudoti kompiuterinius išteklius per internetą.
+Big data technologijos padeda apdoroti ir analizuoti milžiniškus duomenų kiekius.
+Blockchain technologija sukuria saugius ir skaidrius skaitmeninius registrus.
+Kibernetinis saugumas yra būtinas apsisaugoti nuo internetinių grėsmių.
+Programavimo testavimas užtikrina, kad programos veiktų teisingai ir be klaidų.
+
